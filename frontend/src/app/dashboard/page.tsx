@@ -9,8 +9,8 @@ import axios from 'axios';
 export default function DashboardPage() {
   const { user, logout } = useAuth();
   const router = useRouter();
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [matches, setMatches] = useState<any[]>([]);
-
   useEffect(() => {
     // If context initialized and no user, kick to login
     // Wait for initial render to avoid hydration mismatch, though AuthContext does it client-side
